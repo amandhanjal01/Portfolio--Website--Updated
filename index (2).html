@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amanpreet Singh – Web Developer portfolio. Building user-friendly and scalable web applications with modern frameworks like React, Node.js, and MongoDB.">
+    <meta name="keywords" content="Amanpreet Singh, Web Developer, Portfolio, React, Node.js, MERN Stack, JavaScript">
+    <meta name="author" content="Amanpreet Singh">
+    <title>Amanpreet Singh | Web Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#" class="btn btn-nav" id="downloadCV">
+                    <i class="fas fa-download"></i> Resume
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-elements">
+            <div class="hero-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge" data-animate="fade-up">
+                    <span class="status-dot"></span>
+                    Available for Opportunities
+                </div>
+                <h1 class="hero-name" data-animate="fade-up" data-delay="100">
+                    Hi, I'm <span class="gradient-text">Amanpreet Singh</span>
+                </h1>
+                <div class="hero-title-wrap" data-animate="fade-up" data-delay="200">
+                    <span class="hero-title-prefix">I'm a</span>
+                    <span class="typed-text" id="typedText"></span>
+                    <span class="typed-cursor">|</span>
+                </div>
+                <p class="hero-tagline" data-animate="fade-up" data-delay="300">
+                    Building user-friendly and scalable web applications
+                </p>
+                <div class="hero-info" data-animate="fade-up" data-delay="400">
+                    <span class="hero-info-item">
+                        <i class="fas fa-map-marker-alt"></i> Faridabad, India
+                    </span>
+                    <span class="hero-info-item">
+                        <i class="fas fa-envelope"></i> amanpreetsingh@email.com
+                    </span>
+                </div>
+                <div class="hero-buttons" data-animate="fade-up" data-delay="500">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Contact Me</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="hero-socials" data-animate="fade-up" data-delay="600">
+                    <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:amanpreetsingh@email.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+919876543210" class="social-link" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-animate="fade-left" data-delay="300">
+                <div class="hero-code-window">
+                    <div class="code-window-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-filename">developer.js</span>
+                    </div>
+                    <pre class="code-content"><code><span class="code-keyword">const</span> <span class="code-variable">developer</span> = {
+  <span class="code-property">name</span>: <span class="code-string">"Amanpreet Singh"</span>,
+  <span class="code-property">role</span>: <span class="code-string">"Web Developer"</span>,
+  <span class="code-property">skills</span>: [
+    <span class="code-string">"React"</span>, <span class="code-string">"Node.js"</span>,
+    <span class="code-string">"MongoDB"</span>, <span class="code-string">"Express"</span>
+  ],
+  <span class="code-property">passion</span>: <span class="code-string">"Building things"</span>,
+  <span class="code-method">code</span>: () => <span class="code-string">"clean & efficient"</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-user"></i> Introduction</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image" data-animate="fade-right">
+                    <div class="image-frame">
+                        <img src="profile.png" alt="Amanpreet Singh - Web Developer" loading="lazy">
+                        <div class="image-border"></div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="7">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="2">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Years Exp</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Tech Skills</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-animate="fade-left">
+                    <h3 class="about-heading">
+                        Web Developer based in <span class="gradient-text">Faridabad, India</span>
+                    </h3>
+                    <p class="about-text">
+                        To secure a challenging position as a Web Developer where I can leverage my skills in HTML, CSS, JavaScript, and modern frameworks to contribute to innovative projects and grow professionally in a dynamic tech environment.
+                    </p>
+                    <p class="about-text">
+                        I'm passionate about creating clean, efficient, and user-friendly web applications. With a strong foundation in the MERN stack and a keen eye for detail, I transform ideas into polished digital experiences that make a difference.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <strong>Education</strong>
+                                <span>MCA (Pursuing) – LPU</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <strong>Current Role</strong>
+                                <span>Jr. Developer @ Sunstone</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Faridabad, India</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <strong>Languages</strong>
+                                <span>English, Hindi, Punjabi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-briefcase"></i> Career Path</span>
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-dot">
+                        <div class="dot-pulse"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Dec 2024 – Present</span>
+                                <h3 class="timeline-title">Junior Developer</h3>
+                                <span class="timeline-company">
+                                    <i class="fas fa-building"></i> Sunstone Eduversity Pvt Ltd
+                                </span>
+                            </div>
+                            <span class="timeline-badge current">Current</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-code"></i> Writing clean, efficient, and well-documented code</li>
+                            <li><i class="fas fa-bug"></i> Identifying and fixing bugs to improve application stability</li>
+                            <li><i class="fas fa-plus-circle"></i> Contributing to new feature development and enhancements</li>
+                            <li><i class="fas fa-search"></i> Participating in code reviews for quality assurance</li>
+                            <li><i class="fas fa-users"></i> Collaborating with cross-functional teams on projects</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Experience 2 -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Feb 2024 – July 2024</span>
+                                <h3 class="timeline-title">Technical Support Engineer</h3>
+                                <span class="timeline-company">
+                                    <i class="fas fa-building"></i> Tech Mahindra
+                                </span>
+                            </div>
+                        </div>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-network-wired"></i> Troubleshooting complex network and connectivity issues</li>
+                            <li><i class="fas fa-file-alt"></i> Analyzing system logs to diagnose and resolve issues</li>
+                            <li><i class="fas fa-tools"></i> Providing hardware and software technical support</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Networking</span>
+                            <span class="tag">System Admin</span>
+                            <span class="tag">Troubleshooting</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Experience 3 -->
+                <div class="timeline-item" data-animate="fade-up" data-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <span class="timeline-date"><i class="fas fa-calendar-alt"></i> Apr 2023 – Dec 2023</span>
+                                <h3 class="timeline-title">Technical Support Engineer</h3>
+                                <span class="timeline-company">
+                                    <i class="fas fa-building"></i> CIk Telecom Centre Pvt Ltd
+                                </span>
+                            </div>
+                        </div>
+                        <ul class="timeline-list">
+                            <li><i class="fas fa-server"></i> Managing server and network device updates</li>
+                            <li><i class="fas fa-phone-alt"></i> Deploying and maintaining VoIP systems</li>
+                            <li><i class="fas fa-headset"></i> Providing end-to-end client technical support</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">VoIP</span>
+                            <span class="tag">Servers</span>
+                            <span class="tag">Networking</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-cogs"></i> What I Know</span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Web Technologies -->
+                <div class="skill-category" data-animate="fade-up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-html5" style="color: #e34f26;"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-css3-alt" style="color: #1572b6;"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-js-square" style="color: #f7df1e;"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-react" style="color: #61dafb;"></i>
+                                <span>ReactJS</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-node-js" style="color: #339933;"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-server" style="color: #68a063;"></i>
+                                <span>Express.js</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-database" style="color: #47a248;"></i>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="65"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Other Skills -->
+                <div class="skill-category" data-animate="fade-up" data-delay="100">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3>Other Technologies</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fab fa-python" style="color: #3776ab;"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="65"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-database" style="color: #00758f;"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="70"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-network-wired" style="color: #6c9bd2;"></i>
+                                <span>Networking</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <i class="fas fa-desktop" style="color: #9b59b6;"></i>
+                                <span>OS Troubleshooting</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress" data-progress="80"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Soft Skills -->
+                <div class="skill-category" data-animate="fade-up" data-delay="200">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-card">
+                            <i class="fas fa-comments"></i>
+                            <span>Communication</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <i class="fas fa-brain"></i>
+                            <span>Critical Thinking</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <i class="fas fa-people-carry"></i>
+                            <span>Teamwork</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <i class="fas fa-clock"></i>
+                            <span>Time Management</span>
+                        </div>
+                        <div class="soft-skill-card">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-rocket"></i> My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-animate="fade-up">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Jarvis Voice Command</h3>
+                        <p class="project-description">An AI-powered voice command system that responds to user queries, performs web searches, and executes system commands using speech recognition.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Speech API</span>
+                            <span>AI</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-gamepad"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Tic Tac Toe Game</h3>
+                        <p class="project-description">A classic Tic Tac Toe game with a sleek UI, featuring player vs player mode with score tracking and smooth animations.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Netflix Clone</h3>
+                        <p class="project-description">A full-featured Netflix UI clone with dynamic content loading, responsive design, and interactive movie browsing experience.</p>
+                        <div class="project-tech">
+                            <span>ReactJS</span>
+                            <span>CSS</span>
+                            <span>API</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card" data-animate="fade-up">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Amazon Clone</h3>
+                        <p class="project-description">An e-commerce platform clone featuring product listings, shopping cart, user authentication, and responsive checkout flow.</p>
+                        <div class="project-tech">
+                            <span>ReactJS</span>
+                            <span>Node.js</span>
+                            <span>Firebase</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">React Calculator</h3>
+                        <p class="project-description">A modern calculator app built with React featuring clean UI, keyboard support, and history of past calculations.</p>
+                        <div class="project-tech">
+                            <span>ReactJS</span>
+                            <span>CSS</span>
+                            <span>Hooks</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-cloud-sun"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Weather App</h3>
+                        <p class="project-description">Real-time weather application with city search, 5-day forecast, and dynamic weather animations using OpenWeather API.</p>
+                        <div class="project-tech">
+                            <span>ReactJS</span>
+                            <span>API</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 7 -->
+                <div class="project-card featured" data-animate="fade-up" data-delay="100">
+                    <div class="project-image">
+                        <div class="project-icon-bg">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <span class="project-featured-badge">Freelance</span>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Hindustan Venture Travels</h3>
+                        <p class="project-description">A professional travel agency website with booking system, tour packages, responsive galleries, and client testimonials.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                        </div>
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" class="btn btn-sm">
+                            <i class="fas fa-external-link-alt"></i> View Project
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-graduation-cap"></i> Learning</span>
+                <h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="education-grid">
+                <div class="education-col" data-animate="fade-up">
+                    <h3 class="education-col-title"><i class="fas fa-university"></i> Education</h3>
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">Currently Pursuing</span>
+                            <h4>Master of Computer Applications (MCA)</h4>
+                            <p>Lovely Professional University</p>
+                            <span class="edu-status pursuing">In Progress</span>
+                        </div>
+                    </div>
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-content">
+                            <span class="edu-date">2019 – 2022</span>
+                            <h4>BCA – Data Science</h4>
+                            <p>J.C. Bose University of Science & Technology</p>
+                            <span class="edu-status completed">Completed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="education-col" data-animate="fade-up" data-delay="100">
+                    <h3 class="education-col-title"><i class="fas fa-certificate"></i> Certifications</h3>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <h4>MERN Stack Web Development</h4>
+                            <p>Full-Stack Development Certification</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <h4>Python Programming</h4>
+                            <p>Core Python Development</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <h4>MySQL Basics</h4>
+                            <p>Database Management Fundamentals</p>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon"><i class="fas fa-award"></i></div>
+                        <div>
+                            <h4>Oracle Basics</h4>
+                            <p>Oracle Database Essentials</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Languages Section -->
+            <div class="languages-section" data-animate="fade-up">
+                <h3 class="education-col-title"><i class="fas fa-globe"></i> Languages</h3>
+                <div class="languages-grid">
+                    <div class="language-card">
+                        <div class="language-circle" data-level="85">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="language-bg" cx="50" cy="50" r="45"/>
+                                <circle class="language-progress" cx="50" cy="50" r="45" style="--progress: 85"/>
+                            </svg>
+                            <span class="language-level">C1</span>
+                        </div>
+                        <h4>English</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="language-card">
+                        <div class="language-circle" data-level="95">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="language-bg" cx="50" cy="50" r="45"/>
+                                <circle class="language-progress" cx="50" cy="50" r="45" style="--progress: 95"/>
+                            </svg>
+                            <span class="language-level">C2</span>
+                        </div>
+                        <h4>Hindi</h4>
+                        <p>Native / Proficient</p>
+                    </div>
+                    <div class="language-card">
+                        <div class="language-circle" data-level="85">
+                            <svg viewBox="0 0 100 100">
+                                <circle class="language-bg" cx="50" cy="50" r="45"/>
+                                <circle class="language-progress" cx="50" cy="50" r="45" style="--progress: 85"/>
+                            </svg>
+                            <span class="language-level">C1</span>
+                        </div>
+                        <h4>Punjabi</h4>
+                        <p>Advanced</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag"><i class="fas fa-paper-plane"></i> Get In Touch</span>
+                <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="fade-right">
+                    <h3>Let's work together</h3>
+                    <p>Have a project in mind or want to discuss opportunities? I'd love to hear from you. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>amanpreetsingh@email.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <strong>Phone</strong>
+                                <span>+91 98765 43210</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Faridabad, Haryana, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:amanpreetsingh@email.com" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="tel:+919876543210" aria-label="Phone">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-animate="fade-left">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <div class="input-wrap">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <div class="input-wrap">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <div class="input-wrap textarea-wrap">
+                            <i class="fas fa-comment-dots"></i>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>AS<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">
+                    Designed & Built by <span class="gradient-text">Amanpreet Singh</span>
+                </p>
+                <div class="footer-socials">
+                    <a href="https://github.com/amandhanjal01" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:amanpreetsingh@email.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+919876543210" aria-label="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                <p class="footer-copyright">
+                    &copy; 2026 Amanpreet Singh. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
